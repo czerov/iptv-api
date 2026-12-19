@@ -1,12 +1,11 @@
 🕘️更新时间,#genre#
-2026-12-17 03:51:00,http://go.kdsvip.top/ysp/cctv1$订阅源
+2026-12-19 23:26:32,http://cdn5.163189.xyz/163189/rthk33$订阅源
 
 📺央视频道,#genre#
-CCTV-1,http://go.kdsvip.top/ysp/cctv1$订阅源
 CCTV-1,http://cdn5.163189.xyz/163189/rthk33$订阅源
-CCTV-2,http://go.kdsvip.top/ysp/cctv2$订阅源
+CCTV-1,http://go.kdsvip.top/ysp/cctv1$订阅源
 CCTV-2,http://cdn5.163189.xyz/163189/cctv2$订阅源
-CCTV-2,http://pull-hls-f11.douyincdn.com/media/stream-120582480369812140.m3u8?expire=1797583181&sign=21e31e7bff36f1183d49ed0048b6643d&exp_hrchy=w1&arch_hrchy=w1&major_anchor_level=common&t_id=037-2026121116394167776AAB5AEE3B592621-U1AuOM$订阅源
+CCTV-2,http://go.kdsvip.top/ysp/cctv2$订阅源
 CCTV-3,http://cdn5.163189.xyz/163189/cctv3$订阅源
 CCTV-6,http://go.kdsvip.top/ysp/cctv6$订阅源
 CCTV-12,http://cdn5.163189.xyz/163189/cctv12$订阅源
@@ -18,6 +17,8 @@ CCTV-16,http://cdn5.163189.xyz/163189/cctv16$订阅源
 CCTV-17,http://cdn5.163189.xyz/163189/cctv17$订阅源
 
 📡卫视频道,#genre#
+浙江卫视,https://ali-xwl.cztv.com/live/channel011080Pnew.m3u8$订阅源
+北京卫视,http://go.kdsvip.top/ysp/bjws$订阅源
 湖北卫视,http://go.kdsvip.top/ysp/hubws$订阅源
 黑龙江卫视,http://go.kdsvip.top/ysp/hljws$订阅源
 安徽卫视,http://go.kdsvip.top/ysp/ahws$订阅源
@@ -25,20 +26,23 @@ CCTV-17,http://cdn5.163189.xyz/163189/cctv17$订阅源
 东南卫视,http://go.kdsvip.top/ysp/dnws$订阅源
 东南卫视,http://live.zohi.tv/video/s10001-fztv-3/index.m3u8$订阅源
 甘肃卫视,http://go.kdsvip.top/ysp/gsws$订阅源
-甘肃卫视,https://live.gstv.com.cn/live/oxfhvoy.m3u8$订阅源
 甘肃卫视,http://live.zohi.tv/video/s10001-fztv-3/index.m3u8$订阅源
+甘肃卫视,https://live.gstv.com.cn/live/oxfhvoy.m3u8$订阅源
 广西卫视,http://go.kdsvip.top/ysp/gxws$订阅源
 广西卫视,https://hlscdn.liangtv.cn/live/0c4ef3a44b934cacb8b47121dfada66c/d7e04258157b480dae53883cc6f8123b.m3u8$订阅源
 贵州卫视,http://go.kdsvip.top/ysp/gzws$订阅源
 海南卫视,http://go.kdsvip.top/ysp/hainws$订阅源
 河北卫视,http://go.kdsvip.top/ysp/hbws$订阅源
+河北卫视,https://event.pull.hebtv.com/live/live101.m3u8$订阅源
 吉林卫视,http://go.kdsvip.top/ysp/jlws$订阅源
 江西卫视,http://go.kdsvip.top/ysp/jxws$订阅源
+辽宁卫视,http://go.kdsvip.top/ysp/lnws$订阅源
 内蒙古卫视,http://go.kdsvip.top/ysp/nmgws$订阅源
 宁夏卫视,http://go.kdsvip.top/ysp/nxws$订阅源
 青海卫视,http://go.kdsvip.top/ysp/qhws$订阅源
 山西卫视,http://go.kdsvip.top/ysp/sxiws$订阅源
 陕西卫视,http://go.kdsvip.top/ysp/sxws$订阅源
+三沙卫视,https://livessws.hnntv.cn/live/ssws_260111hnntv.m3u8$订阅源
 天津卫视,http://go.kdsvip.top/ysp/tjws$订阅源
 西藏卫视,http://go.kdsvip.top/ysp/xzws$订阅源
 新疆卫视,http://go.kdsvip.top/ysp/xjws$订阅源
